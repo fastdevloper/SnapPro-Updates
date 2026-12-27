@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.1-debug",
+  "versionCode": 10,
+  "versionName": "1.6.2-debug",
   "apkUrl": "https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk",
-  "changelog": "\u2022 Temporarily removed AI Studio (cloud/AI editing) entry points, screens, and backend code until API setup is needed\n\u2022 Kept the full offline Photo Editor intact (Crop, 22 Filters, 17 Adjustments, HSL, Curves, Text, Stickers, Draw, Blur, Portrait, Frames, Watermark, Export)\n\u2022 Clean Room database migration (v2 \u2192 v3) drops ai_generation_history without affecting saved favorites\n\u2022 Preserves v1.6.0 device-aware FPS/quality filtering and v1.5.1 camera black-screen fixes",
-  "sha256": "4a3ff9cfd034efcec13178905f31d093b25486a0b9c7848581a6cac069555c87"
+  "changelog": "\u2022 Full-app audit fixes: released mic/battery/level sensors cleanly when backgrounded (lifecycle-scoped to STARTED)\n\u2022 Fixed custom Frame border color turning off in Photo Editor and removed unsafe eager bitmap recycle\n\u2022 Fixed Camera2 2K/4K stale retry race, Surface/session leaks, front-lens focus mirroring, and PRO_VIDEO panel\n\u2022 Preserved full camera & GPS EXIF metadata in CPU fallback filter and portrait blur processors\n\u2022 Fixed Time-lapse/Panorama bottom-bar side buttons, pending thumbnail filter, and filtered gallery viewer index\n\u2022 Play Store release prep: moved REQUEST_INSTALL_PACKAGES to debug-only manifest & gated self-updater/crash dialog",
+  "sha256": "4ff341a6c1a71db754dc0ac9baa5d385afb3f20c74b30ac3006d6981fd15090f"
 }
