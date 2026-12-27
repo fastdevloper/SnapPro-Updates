@@ -2,7 +2,7 @@
 
 Public APK update feed for **SnapPro** (no source code).
 
-- **Latest Version:** `1.6.2-debug` (build `10`)
+- **Latest Version:** `1.6.3-debug` (build `11`)
 - **Direct APK:** `app-debug.apk`
 - **Manifest:** `version.json`
-- **SHA-256:** `4ff341a6c1a71db754dc0ac9baa5d385afb3f20c74b30ac3006d6981fd15090f`
+- **SHA-256:** `2ecd5407c955966a8df150bc7ae722d36d9511d8b837941bf71e5c46afc20be7`
