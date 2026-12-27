@@ -1,9 +1,8 @@
-# SnapPro Updates Feed
+# SnapPro Updates
 
-Public update manifest (`version.json`) and compiled debug APK for **SnapPro**.
-No application source code is stored in this repository.
+Public APK update feed for **SnapPro** (no source code).
 
-- **Latest version**: `1.3.0-debug` (build `4`)
-- **Direct APK**: [app-debug.apk](https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk)
-- **Manifest**: [version.json](https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/version.json)
-- **SHA-256**: `10f67d06a4f49a73afda358acafc6a6d19c3c5c2ca913e67942233de38bf5299`
+- **Latest Version:** `1.4.0-debug` (build `5`)
+- **Direct APK:** `app-debug.apk`
+- **Manifest:** `version.json`
+- **SHA-256:** `1e27b8c724cd2f7de11aebfc26ed439619e92af5dc16c513efa912891ccd5233`

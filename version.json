@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0-debug",
+  "versionCode": 5,
+  "versionName": "1.4.0-debug",
   "apkUrl": "https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk",
-  "changelog": "• Unlocked real 2K QHD (2560×1440) video recording on Rear & Front lenses via Camera2 + MediaRecorder\n• Unlocked Rear 4K (3840×2160) video recording when exposed by MediaRecorder\n• Added cinematic 24fps mode (natively supported on TECNO LI9)\n• Includes pause/resume, torch, zoom, tap-to-focus, exposure, GPS, and safe fallback to 1080p",
-  "sha256": "10f67d06a4f49a73afda358acafc6a6d19c3c5c2ca913e67942233de38bf5299"
+  "changelog": "\u2022 Full non-destructive Professional Photo Editor with Undo/Redo & Compare Original\n\u2022 12 tools: Crop & Transform (8 ratios, straighten, tilt X/Y), 22 Filters (4 categories), 17 real pixel Adjustments, 8-channel HSL, interactive RGB Curves, Text & Sticker layers, Draw + Eraser, Blur & Selective Brush, Portrait tone tools, Frames, and Watermark\n\u2022 Export sheet with JPEG/PNG/WebP, quality/resolution options, EXIF copy & Share\n\u2022 Added direct Edit button to Quick Review capture preview",
+  "sha256": "1e27b8c724cd2f7de11aebfc26ed439619e92af5dc16c513efa912891ccd5233"
 }
