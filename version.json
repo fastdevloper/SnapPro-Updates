@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.3-debug",
+  "versionCode": 12,
+  "versionName": "1.6.4-debug",
   "apkUrl": "https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk",
-  "changelog": "\u2022 Fixed live camera filters (Cool, Warm, Vivid, B&W, Sepia, Fade, Dramatic, Mono, Vintage) on Android 12\u201315 using hardware RenderEffect on the preview view (zero rebind, zero black flash)\n\u2022 Works across Photo, Beauty, Portrait (even with Bokeh), Night, Pro, Time-lapse, and Panorama\n\u2022 Saved photos bake the matching ColorMatrix filter + Beauty smoothing via PhotoFilterProcessor with zero double-filtering\n\u2022 Added live preview-only RenderEffect support for 2K/4K Camera2 mode with an honest video preview-only hint when GL effect is inactive\n\u2022 Kept live filter carousel thumbnails updating cleanly while switching filters",
-  "sha256": "2ecd5407c955966a8df150bc7ae722d36d9511d8b837941bf71e5c46afc20be7"
+  "changelog": "\u2022 Fixed PhotoWatermarkProcessor reusing a stale ExifInterface after overwriting JPEG (now preserves full EXIF cleanly & releases bitmaps in finally)\n\u2022 Fixed Panorama mode to bake the active camera filter into saved stitched JPEGs (matching live RenderEffect preview)\n\u2022 Added honest preview-only filter hint in Time-lapse mode when GL effect is inactive\n\u2022 Removed the last two non-null assertions (!!) in app source (CrashLogger & Quick Review share)\n\u2022 Branched Privacy Policy network note accurately between debug (self-updater) and release builds",
+  "sha256": "5bcd087487be39b2ad85e9475c32350a90e383cd4d0f30ebca79231c231fbd36"
 }
