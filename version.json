@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0-debug",
+  "versionCode": 6,
+  "versionName": "1.5.0-debug",
   "apkUrl": "https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk",
-  "changelog": "\u2022 Full non-destructive Professional Photo Editor with Undo/Redo & Compare Original\n\u2022 12 tools: Crop & Transform (8 ratios, straighten, tilt X/Y), 22 Filters (4 categories), 17 real pixel Adjustments, 8-channel HSL, interactive RGB Curves, Text & Sticker layers, Draw + Eraser, Blur & Selective Brush, Portrait tone tools, Frames, and Watermark\n\u2022 Export sheet with JPEG/PNG/WebP, quality/resolution options, EXIF copy & Share\n\u2022 Added direct Edit button to Quick Review capture preview",
-  "sha256": "1e27b8c724cd2f7de11aebfc26ed439619e92af5dc16c513efa912891ccd5233"
+  "changelog": "\u2022 Added SnapPro Ultimate AI Studio (21 tools across Generative, Portrait, Enhancement, Background, Style Transfer & Text-to-Image)\n\u2022 Real offline Local CV tools: Android FaceDetector portrait retouch, edge/color background cutout + brush refinement, procedural/custom BG swap, transparent PNG export, bilateral denoise & shadow recovery\n\u2022 Secure HTTPS cloud proxy architecture (zero secrets inside APK), explicit upload consent, Room v2 generation history & seamless Photo Editor handoff\n\u2022 New AI Studio entry buttons in Photo Editor top bar and Gallery viewer",
+  "sha256": "f73bc139a2c821a79cf7f30eac09384f7f67d9e442c0c1b170c9863c979447bd"
 }
