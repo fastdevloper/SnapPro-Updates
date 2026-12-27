@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0-debug",
+  "versionCode": 7,
+  "versionName": "1.5.1-debug",
   "apkUrl": "https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk",
-  "changelog": "\u2022 Added SnapPro Ultimate AI Studio (21 tools across Generative, Portrait, Enhancement, Background, Style Transfer & Text-to-Image)\n\u2022 Real offline Local CV tools: Android FaceDetector portrait retouch, edge/color background cutout + brush refinement, procedural/custom BG swap, transparent PNG export, bilateral denoise & shadow recovery\n\u2022 Secure HTTPS cloud proxy architecture (zero secrets inside APK), explicit upload consent, Room v2 generation history & seamless Photo Editor handoff\n\u2022 New AI Studio entry buttons in Photo Editor top bar and Gallery viewer",
-  "sha256": "f73bc139a2c821a79cf7f30eac09384f7f67d9e442c0c1b170c9863c979447bd"
+  "changelog": "\u2022 Fixed camera black screen race between CameraX bind() and queued unbindAll()\n\u2022 Switched PreviewView to COMPATIBLE TextureView mode to prevent Android 15 SurfaceView black punch-holes after returning from Gallery/Editor/AI Studio\n\u2022 Prevented cold-start CameraX \u2192 Camera2 (2K/4K) sensor collision and added auto-retry + 5s watchdog + Surface cleanup",
+  "sha256": "7fd5cfa9a13396ddf7edc43cef19b8966b9d167103dc4fdeb51dd00a1706953b"
 }
