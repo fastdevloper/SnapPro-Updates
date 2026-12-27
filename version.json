@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.1-debug",
+  "versionCode": 8,
+  "versionName": "1.6.0-debug",
   "apkUrl": "https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk",
-  "changelog": "\u2022 Fixed camera black screen race between CameraX bind() and queued unbindAll()\n\u2022 Switched PreviewView to COMPATIBLE TextureView mode to prevent Android 15 SurfaceView black punch-holes after returning from Gallery/Editor/AI Studio\n\u2022 Prevented cold-start CameraX \u2192 Camera2 (2K/4K) sensor collision and added auto-retry + 5s watchdog + Surface cleanup",
-  "sha256": "7fd5cfa9a13396ddf7edc43cef19b8966b9d167103dc4fdeb51dd00a1706953b"
+  "changelog": "\u2022 Device-aware FPS & Video Quality: Settings and Camera top bar now show only the video resolutions (720p/1080p/2K/4K) and frame rates supported on your phone and lens\n\u2022 Unsupported FPS/quality options are hidden (e.g., 60fps hidden when device reports max 30fps, 4K hidden on front lens if unsupported) and saved unsupported values auto-reset cleanly\n\u2022 When a lens supports only 1 option, the selector becomes read-only instead of letting you tap an unsupported option\n\u2022 Includes v1.5.1 camera black-screen fixes (CameraX bind/unbindAll race guard, TextureView COMPATIBLE preview mode, cold-start Camera2 handoff delay, auto-retry & 5s watchdog)",
+  "sha256": "8cd8386ed0f574fa8646448aae38310ade2b0dd27f13d22039a78c79147d8de8"
 }
