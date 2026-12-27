@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "1.3.0-debug",
+  "apkUrl": "https://raw.githubusercontent.com/fastdevloper/SnapPro-Updates/main/app-debug.apk",
+  "changelog": "• Unlocked real 2K QHD (2560×1440) video recording on Rear & Front lenses via Camera2 + MediaRecorder\n• Unlocked Rear 4K (3840×2160) video recording when exposed by MediaRecorder\n• Added cinematic 24fps mode (natively supported on TECNO LI9)\n• Includes pause/resume, torch, zoom, tap-to-focus, exposure, GPS, and safe fallback to 1080p",
+  "sha256": "10f67d06a4f49a73afda358acafc6a6d19c3c5c2ca913e67942233de38bf5299"
+}
